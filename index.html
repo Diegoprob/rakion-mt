@@ -1,122 +1,14 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rakion MT Sorteador</title>
+<!doctype html><html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0A0A0A"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MAI Store"><meta name="description" content="Polos MAI Store en Pucallpa. Catálogo, reservas y gestión de inventario."><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png"><style>:root{color-scheme:dark;--bg:#0a0a0a;--panel:#141414;--panel2:#1d1d1d;--line:#2b2b2b;--text:#f6f4ee;--muted:#a4a3a1;--gold:#f59e0b;--green:#35c67b;--red:#ff7777;--radius:18px;--shadow:0 12px 40px #0005}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;line-height:1.45;min-height:100dvh}button,input,select,textarea{font:inherit;font-size:16px}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button,a.btn{cursor:pointer;touch-action:manipulation}button:disabled{cursor:not-allowed;opacity:.45}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button,.btn{border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--text);min-height:46px;padding:10px 14px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-align:center}button.gold,.btn.gold{background:var(--gold);border-color:var(--gold);color:#171006}button.green,.btn.green{background:#123a27;border-color:#245c3e;color:#8df4b8}button.danger{background:#321c1c;color:#ffaaaa;border-color:#643434}button.ghost,.btn.ghost{background:transparent}button.small,.btn.small{font-size:13px;min-height:44px;padding:8px 10px}.top{position:sticky;top:0;z-index:5;background:#0a0a0aee;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}.top-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px}.brand{display:flex;align-items:center;gap:10px}.mark{width:42px;height:42px;display:grid;place-items:center;background:var(--gold);color:#0a0a0a;border-radius:12px;font-weight:950;letter-spacing:-2px;font-size:21px}.brand strong{font-size:17px;letter-spacing:2px;display:block;line-height:1.15}.brand small{color:var(--muted);font-size:11px;letter-spacing:1px}.top-actions{display:flex;gap:6px;align-items:center}.wrap{max-width:1180px;margin:auto;padding:24px 18px calc(95px + env(safe-area-inset-bottom))}.hero{background:radial-gradient(ellipse at 95% 10%,#5d370e 0,transparent 55%),linear-gradient(120deg,#1c1a16,#101010);border:1px solid #49351a;border-radius:24px;padding:26px 22px;margin-bottom:24px;overflow:hidden}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(32px,6vw,58px);line-height:1.03;margin:10px 0 12px;letter-spacing:-1.7px}.hero p{max-width:580px;color:#cbc6bd;margin:0}.hero .pill{margin-top:17px}.pill,.badge{display:inline-flex;align-items:center;gap:6px;border:1px solid #544321;background:#2b2111;color:#f7c56b;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:700}.badge.good{background:#142c21;border-color:#294f38;color:#8ae4aa}.badge.bad{background:#351b1b;border-color:#653232;color:#ff9c9c}.badge.neutral{background:#252525;border-color:#383838;color:#bbb}.filter{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none}.filter button{flex:0 0 auto;min-width:57px}.filter .active{background:var(--gold);color:#141006;border-color:var(--gold)}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 13px}.section-head h2{font-size:21px;margin:0;letter-spacing:-.5px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}.pad{padding:17px}.product-photo{width:100%;aspect-ratio:4/3;object-fit:cover;background:#242424;display:block}.product-image{position:relative}.product-image .badge{position:absolute;top:11px;left:11px}.product h3,.card h3{font-size:19px;margin:0 0 5px;letter-spacing:-.4px}.price{font-size:25px;font-weight:850;color:var(--gold);white-space:nowrap}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.sizes{display:grid;gap:8px;margin-top:15px}.size-btn{width:100%;justify-content:space-between;min-height:48px;text-align:left}.size-btn.out{color:#a5a5a5;background:#222;border-color:#383838}.size-btn span:last-child{font-size:12px}.last{color:var(--red);font-size:12px;font-weight:700;margin-top:2px}.footer{color:#777;text-align:center;font-size:12px;padding:25px 12px}.tabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 0 20px}.tabs button{flex:1;white-space:nowrap}.tabs .active{color:var(--gold);border-color:#80560d;background:#2b2111}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}.stat{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:14px;min-width:0}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:clamp(20px,4vw,29px);letter-spacing:-.8px;margin-top:5px;overflow-wrap:anywhere}.stat.gold strong{color:var(--gold)}.stat.green strong{color:var(--green)}.notice{padding:12px 14px;background:#251e13;border:1px solid #58401c;border-radius:12px;color:#e8c28a;font-size:13px;margin-bottom:15px}.admin-product{margin-bottom:12px}.mini-photo{width:66px;height:66px;border-radius:11px;object-fit:cover;background:#292929;flex-shrink:0}.product-title{display:flex;align-items:center;gap:12px;min-width:0}.admin-actions{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.size-row{display:grid;grid-template-columns:38px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line);align-items:start}.size-letter{font-weight:900;font-size:20px;color:var(--gold);padding-top:4px}.size-meta{font-size:12px;color:var(--muted);margin-bottom:7px}.action-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.action-grid .wide{grid-column:1/-1}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:650;color:#c9c5bd}input,select,textarea{width:100%;border:1px solid #3a3a3a;border-radius:11px;background:#202020;color:var(--text);min-height:48px;padding:11px 12px;outline:none}input[type=checkbox]{width:22px;min-height:22px;accent-color:var(--gold)}input[type=file]{font-size:16px;padding:8px}input[type=number]{appearance:textfield}textarea{min-height:80px;resize:vertical}.form-actions{display:flex;gap:8px;margin-top:18px}.form-actions>*{flex:1}.empty{padding:24px;text-align:center;border:1px dashed #3b3b3b;border-radius:14px;color:var(--muted)}.stack{display:grid;gap:12px}.line-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.line-item:last-child{border-bottom:0}.line-item strong{display:block}.progress{height:12px;border-radius:99px;background:#292929;overflow:hidden;margin:9px 0}.progress>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#b77508,#fbbf24)}.progress.green>i{background:var(--green)}.lot{margin-bottom:14px}.lot .stats{margin-top:15px;margin-bottom:8px}.chart-row{display:grid;grid-template-columns:28px 1fr 66px;gap:10px;align-items:center;margin:12px 0}.chart-row .progress{margin:0}.chart-row strong:last-child{text-align:right}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;white-space:nowrap}th,td{padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px}dialog{width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 30px);overflow:auto;border:1px solid #444;border-radius:20px;background:#171717;color:var(--text);padding:20px;box-shadow:0 25px 90px #000a}dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}dialog h2{margin:0 0 15px;font-size:23px}#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:30;background:#292929;color:#fff;border:1px solid #505050;box-shadow:var(--shadow);padding:12px 18px;border-radius:12px;max-width:calc(100% - 24px);width:max-content;display:none;font-size:14px}#toast.show{display:block}.ticket{background:#fff;color:#171717;border-radius:10px;padding:23px;line-height:1.5}.ticket h2{font-size:25px;margin:0;color:#171717}.ticket .muted{color:#555}.ticket .line-item{border-color:#ddd}.ticket .price{color:#171717}.login{max-width:420px;margin:35px auto}.login h1{margin:0 0 10px}.sync{font-size:11px;color:#a6a6a6;white-space:nowrap}.sync:before{content:'●';color:var(--gold);margin-right:5px}.sync.live:before{color:var(--green)}.sync.error:before{color:var(--red)}.split{display:grid;gap:14px}.check{display:flex;align-items:center;gap:9px}.navfoot{position:fixed;bottom:0;left:0;right:0;z-index:4;background:#111e;border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:6px;backdrop-filter:blur(15px)}.navfoot button{flex:1;max-width:170px;background:transparent;border-color:transparent;font-size:13px}.navfoot .active{color:var(--gold);background:#282014;border-color:#4d3614}.nowrap{white-space:nowrap}.positive{color:var(--green)}.negative{color:var(--red)}@media(min-width:720px){.wrap{padding:30px 28px 100px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.lot .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr 1fr}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.hero{padding:34px}.navfoot{display:none}.size-row{grid-template-columns:44px 1fr}}@media(max-width:420px){.top-inner{padding:11px 12px}.wrap{padding-left:12px;padding-right:12px}.top-actions .sync{display:none}.form-grid{gap:10px}.pad{padding:14px}.top-actions button,.top-actions .btn{padding:8px 10px;font-size:13px}.row{gap:7px}.brand strong{font-size:15px}.mark{width:38px;height:38px}.hero{padding:24px 17px}}
 
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+.inventory-photo{position:relative;display:block;width:100%;height:190px;margin:0 0 13px;padding:0;overflow:hidden;background:#222;border-radius:13px;border:1px solid var(--line)}.inventory-photo img{display:block;width:100%;height:100%;object-fit:contain}.inventory-photo span{position:absolute;right:8px;bottom:8px;background:#000c;border:1px solid #555;border-radius:8px;padding:5px 8px;font-size:12px;color:#fff}.photo-large{display:block;width:100%;max-height:340px;min-height:125px;object-fit:contain;background:#222;border:1px solid var(--line);border-radius:12px}.color-tag{display:inline-block;color:#ddd;font-size:12px;margin-top:5px;background:#242424;border:1px solid #383838;border-radius:8px;padding:3px 8px}.product-photo{object-fit:contain}.form-actions{position:sticky;bottom:0;background:#171717;padding:10px 0 0}.ticket+.form-actions{position:static}
 
-<header>
-    <h1>🎮 Rakion MT Sorteador</h1>
-</header>
+#toast{top:calc(12px + env(safe-area-inset-top));bottom:auto;z-index:100;background:#202b23;border-color:#4d8c60;font-size:16px;font-weight:650;max-width:calc(100% - 24px);overflow-wrap:anywhere}.operation-feedback{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#123a27;border:1px solid #38774b;color:#a7f3c4;padding:12px;border-radius:12px;margin:0 0 12px;font-size:15px;font-weight:650}.consult-shortcut{margin-bottom:16px}.consult-shortcut button{width:100%}.consult-record{border-top:1px solid var(--line);padding:12px 0}.consult-record .row{flex-wrap:wrap}.modal-error{color:#ffc2c2;background:#321c1c;border:1px solid #643434;padding:10px;border-radius:10px;margin-top:12px}.navfoot{overflow-x:auto;justify-content:flex-start}.navfoot button{flex:1 0 auto;min-width:0;padding:8px 9px;font-size:12px}.tabs{flex-wrap:wrap;overflow:visible}.tabs button{flex:1 1 auto}
 
-<div class="container">
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:14px}.gallery-grid button{width:100%;margin-top:6px}.gallery-thumb{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#111;border-radius:12px}.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:6px}.tabs button{font-size:14px;min-height:44px}.navfoot{overflow-x:auto;justify-content:flex-start}.navfoot button{flex:0 0 auto;min-height:44px;min-width:80px}.operation-feedback{position:sticky;top:65px;z-index:3}.operation-feedback span{overflow-wrap:anywhere}input,select,textarea{font-size:16px!important}@media(max-width:600px){.wrap{padding-left:12px;padding-right:12px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.navfoot{display:flex}.navfoot button{font-size:13px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid .card{padding:8px}.gallery-grid button{font-size:13px}.operation-feedback{position:static}}
 
-    <!-- JUGADORES -->
-  <section class="card">
-        <h2>👥 Gestión de Jugadores</h2>
+/* V4.1 — Stock compacto de solo lectura */
+.stock-view{max-width:900px;margin:auto}.stock-section-head{margin:0 0 10px}.stock-section-head h2{font-size:23px}.stock-live{flex-shrink:0;color:var(--gold);font-size:16px;font-weight:850;background:#2b2111;border:1px solid #544321;padding:8px 10px;border-radius:10px}.stock-summary{display:flex;gap:6px;margin:0 0 12px}.stock-summary>div{flex:1;min-width:0;text-align:center;background:#161616;border:1px solid var(--line);padding:7px 3px;border-radius:10px}.stock-summary span{display:block;font-size:11px;color:var(--muted)}.stock-summary strong{display:block;font-size:21px;color:var(--gold);line-height:1.25}.stock-filters{padding:10px;background:#141414;border:1px solid var(--line);border-radius:12px}.stock-search-label{font-size:12px;color:var(--muted);display:block;margin-bottom:4px}.stock-filters input{min-height:44px;padding:8px 10px}.stock-size-filters{display:flex;gap:5px;margin:8px 0}.stock-size-filters button{flex:1;min-width:0;min-height:44px;padding:6px;font-size:14px}.stock-size-filters button.active{background:#f59e0b;color:#151006;border-color:#f59e0b}.stock-status-row{display:flex;align-items:center;gap:7px}.stock-status-row label{font-size:12px;color:var(--muted)}.stock-status-row select{flex:1;min-width:0;min-height:44px;padding:6px}.stock-status-row button{flex-shrink:0;padding:6px 9px}.stock-result-label{font-size:12px;color:var(--muted);margin:12px 0 6px}.stock-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:6px}.stock-card{display:grid;grid-template-columns:68px minmax(0,1fr);gap:9px;align-items:center;padding:8px;background:#151515;border:1px solid #303030;border-radius:11px;min-width:0}.stock-image{padding:0;width:68px;height:80px;min-height:0;border-radius:8px;overflow:hidden;background:#252525}.stock-image img{width:100%;height:100%;display:block;object-fit:contain}.stock-detail{min-width:0}.stock-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:5px}.stock-name{font-size:15px;line-height:1.2;font-weight:800;overflow-wrap:anywhere;min-width:0}.stock-total{flex-shrink:0;font-size:11px;font-weight:800;color:#8ae4aa;white-space:nowrap}.stock-total.is-zero{color:#aaa}.stock-meta{font-size:11px;color:var(--muted);line-height:1.2;margin:3px 0 5px;overflow-wrap:anywhere}.stock-sizes{display:flex;gap:4px}.stock-chip{flex:1;min-width:0;display:flex;justify-content:center;align-items:center;gap:5px;padding:3px 4px;border:1px solid #333;background:#222;border-radius:6px;font-size:12px;color:#a4a3a1}.stock-chip strong{font-size:15px;line-height:1.1}.stock-chip.has-stock{background:#132b1f;border-color:#2a503b;color:#8ae4aa}.stock-chip.chosen{outline:1px solid var(--gold)}.stock-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:3px;margin-top:4px;font-size:11px;line-height:1.15}.stock-price{font-weight:700;color:var(--gold)}.stock-reserved{color:#e2c38b}.stock-hint{font-size:11px;margin-top:12px}@media(max-width:360px){.stock-card{grid-template-columns:56px minmax(0,1fr);gap:7px}.stock-image{width:56px;height:72px}.stock-chip{gap:3px}.stock-name{font-size:14px}}
 
-        <div class="agregar-jugador">
-            <input
-                type="text"
-                id="nuevoJugador"
-                placeholder="Nombre del jugador"
-            >
-            <button id="btnAgregar">
-                Agregar
-            </button>
-        </div>
-
-        <div id="listaJugadores"></div>
-    </section>
-    <!-- CONFIG -->
-    <section class="card">
-    <h2>📋 Información</h2>
-
-    <p>
-        Selecciona los jugadores participantes y asigna un bombo a cada uno.
-    </p>
-
-    <p>
-        Cada bombo debe contener exactamente 2 jugadores.
-    </p>
-
-    <p>
-        El ganador del sorteo irá al Equipo Azul y el otro al Equipo Rojo.
-    </p>
-</section>
-    <!-- PARTICIPANTES -->
-    <section class="card">
-        <h2>🎯 Participantes</h2>
-
-        <p>
-            Selecciona quienes jugarán y luego asigna bombos.
-        </p>
-
-        <div id="participantes"></div>
-    </section>
-
-    <!-- BOMBOS -->
-    <section class="card">
-        <h2>🏆 Bombos</h2>
-
-        <div id="bombosContainer"></div>
-    </section>
-
-    <!-- RULETA -->
-    <section class="card">
-        <h2>🎡 Sorteo</h2>
-
-        <div class="ruleta-container">
-
-            <div class="flecha">
-                ▼
-            </div>
-
-            <div id="ruleta">
-                Presiona iniciar
-            </div>
-
-        </div>
-
-        <button id="btnSortear">
-            🎲 Iniciar Sorteo
-        </button>
-    </section>
-
-    <!-- RESULTADO -->
-    <section class="card">
-
-        <h2>🔥 Equipos</h2>
-
-        <div class="equipos">
-
-            <div class="equipo">
-
-                <h3>🔵 Equipo Azul</h3>
-
-                <ul id="equipoA"></ul>
-
-            </div>
-
-            <div class="equipo">
-
-                <h3>🔴 Equipo Rojo</h3>
-
-                <ul id="equipoB"></ul>
-
-            </div>
-
-        </div>
-
-    </section>
-
-</div>
-
-<script src="script.js"></script>
-
-</body>
-</html>
+/* V4.2 — hierarchy by model, fabric and colour */
+.master-group{background:#151515;border:1px solid var(--line);border-radius:13px;overflow:hidden}.master-head{width:100%;display:flex;align-items:center;text-align:left;gap:10px;padding:10px;background:transparent;border:0;min-height:64px;border-radius:0}.master-head img{width:50px;height:57px;object-fit:contain;background:#222;border-radius:7px;flex:none}.master-text{flex:1;min-width:0;overflow-wrap:anywhere}.master-text strong{display:block;font-size:17px;line-height:1.25}.master-text small,.master-count small{display:block;font-size:11px;color:var(--muted);font-weight:400}.master-count{font-size:22px;font-weight:800;color:var(--gold);text-align:right;flex:none}.master-arrow{color:var(--gold);font-size:22px;min-width:16px;text-align:center}.master-summary{padding:0 10px 9px 70px}.master-body{padding:8px;border-top:1px solid var(--line)}.fabric-group+.fabric-group{margin-top:12px}.fabric-group h3{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;padding:6px 3px;color:var(--gold);margin:0 0 4px}.fabric-group h3 span{font-size:12px;color:var(--muted);font-weight:400}.fabric-group .stock-card{margin-bottom:6px}.inv-variant{margin-bottom:6px}.inv-variant-head{display:flex;justify-content:space-between;text-align:left;width:100%;font-size:14px;gap:6px}.inv-variant .stack{margin:6px 0 10px}.fabric-report{padding:10px 0;border-top:1px solid var(--line);font-size:14px}.stock-filters .form-grid{gap:6px;margin:8px 0}.stock-filters .field{min-width:0}.stock-filters select{width:100%;min-width:0}.stock-filters label{font-size:12px}@media(max-width:360px){.master-summary{padding-left:10px}.master-head{gap:6px}.master-text strong{font-size:15px}}
+</style><title>MAI Store · Pucallpa</title></head><body><div id="app"></div><div id="toast" role="status" aria-live="polite"></div><dialog id="modal"></dialog><script>window.MAI_CONFIG={enabled:true};</script><script src="./firebase-config.js"></script><script type="module" src="./app.js?v=9"></script></body></html>
